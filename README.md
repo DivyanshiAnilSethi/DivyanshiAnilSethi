@@ -163,23 +163,6 @@ B.Tech – Computer Science Engineering | 2022 – 2026
 
 ---
 
-## GitHub Analytics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=DivyanshiAnilSethi&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DivyanshiAnilSethi&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=DivyanshiAnilSethi&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-
 
 ## Let's Connect
 
