@@ -179,15 +179,7 @@ B.Tech – Computer Science Engineering | 2022 – 2026
 
 ---
 
-## Contribution Activity
 
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/DivyanshiAnilSethi/DivyanshiAnilSethi/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
-
-</div>
-
----
 
 ## Let's Connect
 
