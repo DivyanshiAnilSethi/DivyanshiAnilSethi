@@ -146,18 +146,17 @@ PG Diploma in AI/ML & Agentic AI Engineering | 2026 – Present
 
 B.Tech – Computer Science Engineering | 2022 – 2026
 
-- CPI: 9.91
 - Honors in AI & Data Science
 
 ---
 
 ## Certifications & Achievements
 
-- Oracle Certified Professional – Generative AI (91.5%)
+- Oracle Certified Professional – Generative AI
 - IBM SkillsBuild – AI Agent Architect
 - IBM SkillsBuild – Data Analytics with Python
 - IBM SkillsBuild – Data Fundamentals
-- IIT Bombay Spoken Tutorial – Python & ML (97%)
+- IIT Bombay Spoken Tutorial – Python & ML
 - Tata iQ GenAI Data Analytics Simulation – Forage
 - Finalist – Dewang Mehta IT Awards, 2026 (ISRO project)
 - Participant – AI Conclave, Ahmedabad (2024)
