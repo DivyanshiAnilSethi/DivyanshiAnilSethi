@@ -73,7 +73,7 @@ I'm interested in working with data, exploring machine learning techniques and b
 
 ## Featured Projects
 
-### 🛰️ ISRO – Server Monitoring & Metric Prediction
+### 🛰️ ISRO - Server Monitoring & Metric Prediction
 
 **Python · Pandas · Scikit-learn · Zabbix · Prometheus · Grafana**
 
@@ -99,7 +99,7 @@ A machine learning project exploring hotel overbooking strategies using booking 
 
 [View Repository](https://github.com/DivyanshiAnilSethi/Hotel_booking_optimization)
 
-### 📊 Kalpa Health – Home Collection Offer Analysis
+### 📊 Kalpa Health - Home Collection Offer Analysis
 
 **Python · Pandas · NumPy · Matplotlib · Decision Analysis**
 
@@ -112,7 +112,7 @@ An IIT Gandhinagar group project investigating whether waiving home-collection f
 - Compared the cost per additional booking against the value of tests booked.
 - Recommended maintaining the budget and testing the offer using a randomized hold-out group.
 
-### 🛍️ MarketLane – Customer, Product & Order Analysis
+### 🛍️ MarketLane - Customer, Product & Order Analysis
 
 **Python · Pandas · NumPy · Matplotlib · Data Analytics**
 
